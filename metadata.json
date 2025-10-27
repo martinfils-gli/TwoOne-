@@ -1,0 +1,5 @@
+{
+  "name": "OliHub",
+  "description": "A sports betting application interface clone, showcasing a dynamic and feature-rich UI for live events, promotions, and popular bets. Built with React and TypeScript.",
+  "requestFramePermissions": []
+}
